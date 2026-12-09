@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ödevlik GO — Gizlilik Politikası</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+         max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; color: #1d2433; background: #fff; }
+  h1 { font-size: 1.7rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e3e6ec; padding-bottom: .3rem; }
+  .meta { color: #5b6475; font-size: .95rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #e3e6ec; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f5f7fa; }
+  a { color: #1a5fb4; }
+  hr { margin: 3rem 0; border: 0; border-top: 2px solid #e3e6ec; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #12161f; color: #e4e7ee; }
+    th { background: #1c2230; } th, td, h2 { border-color: #2a3242; }
+    .meta { color: #9aa3b5; } a { color: #8ab4f8; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Ödevlik GO — Gizlilik Politikası</h1>
+<p class="meta">Son güncelleme: 9 Aralık 2026 · Geliştirici: İbrahim Kenkaya ·
+İletişim: <a href="mailto:ikenkaya@gmail.com">ikenkaya@gmail.com</a> ·
+<a href="#en">English version below</a></p>
+
+<p>Bu politika, Android ve iOS için yayımlanan <strong>Ödevlik GO</strong> uygulamasının (“Uygulama”) hangi
+bilgileri, neden ve nasıl işlediğini açıklar. Uygulama; ders koçunun (veya öğretmenin) öğrenciye haftalık
+çalışma planı vermesini, öğrencinin ve velinin sonuçları girmesini ve gelişimin izlenmesini sağlar.
+Kısaca: <strong>reklam yok, kullanım analizi yok, verileriniz satılmaz ve reklam amacıyla kullanılmaz.</strong>
+Bilgiler yalnızca koç, öğrenci ve velinin uygulamayı birlikte kullanabilmesi için saklanır.</p>
+
+<h2>1. Kimler kullanır, hesaplar nasıl açılır?</h2>
+<ul>
+  <li><strong>Koç / öğretmen:</strong> Google hesabıyla ya da e-posta ve şifreyle hesap açar.</li>
+  <li><strong>Öğrenci ve veli:</strong> e-posta veya Google hesabı istenmez. Koçun verdiği davet koduyla aile
+  cihazı öğrenciye bağlanır; bunun için cihaza kimliksiz (anonim) bir oturum açılır. Veli ekranı, velinin
+  belirlediği bir PIN ile ayrılır.</li>
+  <li>Uygulama 5, 6 ve 7. sınıf öğrencilerine yöneliktir. Öğrenci kaydını koç oluşturur; aile cihazının bağlanması
+  veli bilgisi ve onayıyla yapılmalıdır. Uygulama kullanıcı ile koç arasındaki eğitim ilişkisinin yerine geçmez.</li>
+</ul>
+
+<h2>2. Hangi bilgiler işlenir?</h2>
+<table>
+  <tr><th>Bilgi</th><th>Kimden</th><th>Neden</th></tr>
+  <tr><td>Ad soyad, e-posta adresi (Google veya e-posta girişi)</td><td>Koç</td><td>Hesap açmak ve giriş yapmak</td></tr>
+  <tr><td>WhatsApp telefon numarası (isteğe bağlı)</td><td>Koç</td><td>Ailenin “Koçuma bildir” mesajını koça iletebilmesi</td></tr>
+  <tr><td>Öğrencinin adı ve sınıf düzeyi</td><td>Koç girer</td><td>Plan ve müfredatı sınıfa göre göstermek</td></tr>
+  <tr><td>Veli telefon numarası (isteğe bağlı)</td><td>Koç girer</td><td>Koçun bildirimi WhatsApp/Telegram ile de iletebilmesi</td></tr>
+  <tr><td>Veli PIN'i</td><td>Veli</td><td>Veli ekranını ayırmak. PIN düz olarak saklanmaz, yalnızca geri çevrilemez özeti (SHA-256) saklanır</td></tr>
+  <tr><td>Çalışma planları, ödevler, soru sayıları (doğru/yanlış/boş), kitap ve kaynak listeleri, deneme sonuçları, kısa notlar</td><td>Koç, öğrenci, veli</td><td>Uygulamanın asıl işlevi: plan, takip, konu analizi, haftalık karne</td></tr>
+  <tr><td>Uygulama içi bildirimler ve koç–veli notları</td><td>Koç, öğrenci, veli</td><td>Taraflar arasında bilgilendirme</td></tr>
+</table>
+<p>Uygulama konum, rehber, kamera, mikrofon, fotoğraf, reklam kimliği veya cihazdaki başka uygulamalar hakkında
+bilgi <strong>toplamaz</strong>.</p>
+
+<h2>3. Bilgiler nerede saklanır, kimler görür?</h2>
+<ul>
+  <li>Bilgiler Google'ın <strong>Firebase</strong> hizmetlerinde (Firebase Authentication ve Cloud Firestore)
+  saklanır. Google'ın sunucuları Türkiye dışında bulunabilir; aktarım şifreli bağlantıyla yapılır. Google bu
+  hizmetlerde veri işleyen sıfatıyla çalışır:
+  <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</li>
+  <li>Bir öğrencinin bilgilerini yalnızca o öğrencinin <strong>bağlı olduğu koç</strong> ve öğrencinin
+  <strong>aile cihazı</strong> görebilir. Bu erişim sunucu tarafındaki güvenlik kurallarıyla sınırlandırılmıştır.</li>
+  <li>Koç–veli notları öğrenci ekranında gösterilmez ve veli PIN'i ile ayrılır. Ancak öğrenci ve veli aynı
+  cihazı paylaştığı için bu ayrım bir şifreleme değildir; hassas konular için yüz yüze görüşme önerilir.</li>
+  <li>Bilgiler üçüncü taraflarla paylaşılmaz, satılmaz, reklam veya profil çıkarma amacıyla kullanılmaz.</li>
+  <li>Uygulamanın demo modunda girilen bilgiler yalnızca cihazda kalır, sunucuya gönderilmez.</li>
+</ul>
+
+<h2>4. Paylaşma, WhatsApp / Telegram ve PDF</h2>
+<p>“Bildir”, “Paylaş” veya “Karneyi gönder” gibi bir düğmeye bastığınızda, hazırlanan metin ya da PDF sizin
+seçtiğiniz uygulamaya (ör. WhatsApp, Telegram) cihazınızın paylaşım özelliğiyle aktarılır. Bu yalnızca sizin
+isteğinizle olur ve gönderilen içerik o uygulamanın gizlilik politikasına tabidir. Davet bağlantıları Google Play
+sayfasını açar.</p>
+
+<h2>5. Saklama süresi ve silme</h2>
+<ul>
+  <li>Bilgiler hesap kullanıldığı sürece saklanır. Koç bir öğrenciyi, çalışmayı, denemeyi veya kaynağı uygulamadan
+  silebilir.</li>
+  <li>Hesabınızın ve ilişkili tüm verilerin (koç hesabı silinirse ona bağlı öğrenci kayıtları dahil) silinmesini
+  <a href="mailto:ikenkaya@gmail.com?subject=%C3%96devlik%20GO%20hesap%20silme">ikenkaya@gmail.com</a>
+  adresine “Ödevlik GO hesap silme” konulu bir e-postayla isteyebilirsiniz. Talep, hesabın size ait olduğu
+  doğrulandıktan sonra en geç 30 gün içinde yerine getirilir; silinen veriler geri getirilemez.</li>
+  <li>Uygulamayı silmek, sunucudaki bilgileri tek başına silmez.</li>
+</ul>
+
+<h2>6. Haklarınız (KVKK)</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında; verilerinizin işlenip işlenmediğini öğrenme,
+bilgi isteme, düzeltilmesini veya silinmesini isteme ve itiraz etme haklarına sahipsiniz. Velisi olduğunuz
+öğrencinin verileri için de bu hakları kullanabilirsiniz. Talepleriniz için yukarıdaki e-posta adresine
+yazabilirsiniz.</p>
+
+<h2>7. Güvenlik</h2>
+<p>Sunucuyla iletişim şifreli (HTTPS/TLS) yapılır, erişim kimlik doğrulama ve güvenlik kurallarıyla sınırlanır.
+Hiçbir sistem tamamen risksiz değildir; bir güvenlik ihlali fark edilirse etkilenen kullanıcılar bilgilendirilir.</p>
+
+<h2>8. Değişiklikler</h2>
+<p>Bu politika güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır ve üstteki tarih değiştirilir.</p>
+
+<hr>
+
+<h1 id="en">Ödevlik GO — Privacy Policy</h1>
+<p class="meta">Last updated: 9 December 2026 · Developer: İbrahim Kenkaya ·
+Contact: <a href="mailto:ikenkaya@gmail.com">ikenkaya@gmail.com</a></p>
+
+<p><strong>Ödevlik GO</strong> lets a tutor or teacher give a student a weekly study plan, and lets the student
+and parent enter results and follow progress. No ads, no usage analytics; your data is not sold or used for
+advertising.</p>
+<ul>
+  <li><strong>Accounts:</strong> tutors sign in with Google or email and password. Students and parents need no
+  email: the family device is linked to the student with the tutor's invite code using an anonymous sign-in. The
+  parent screen is separated by a PIN, stored only as a one-way SHA-256 hash.</li>
+  <li><strong>Data processed:</strong> tutor name and email, optional tutor WhatsApp number; student name and
+  grade, optional parent phone number; study plans, homework, question counts, books and resources, mock exam
+  results, short notes, in-app notices and tutor–parent notes. No location, contacts, camera, microphone,
+  photos or advertising ID.</li>
+  <li><strong>Storage and access:</strong> data is stored in Google Firebase (Authentication, Cloud Firestore),
+  possibly outside Turkey, over encrypted connections. A student's data can only be read by the linked tutor and
+  the student's family device, enforced by server-side security rules. Data is not shared with third parties.
+  Demo-mode data stays on the device.</li>
+  <li><strong>Sharing:</strong> when you tap Notify / Share / Send report, the text or PDF is handed to the app you
+  choose (e.g., WhatsApp, Telegram) only at your request.</li>
+  <li><strong>Deletion:</strong> request deletion of your account and all related data by email to
+  <a href="mailto:ikenkaya@gmail.com?subject=%C3%96devlik%20GO%20account%20deletion">ikenkaya@gmail.com</a>;
+  it is completed within 30 days after verification. Uninstalling the app does not delete server data.</li>
+  <li><strong>Children:</strong> the app is intended for grade 5–7 students; the student record is created by the
+  tutor and the family device should be linked with the parent's knowledge and consent.</li>
+</ul>
+
+</body>
+</html>
